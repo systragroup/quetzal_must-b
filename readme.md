@@ -6,7 +6,7 @@ Modèle de transport basé sur [Quetzal](https://github.com/systragroup/quetzal)
 
 - Git
 - Sous Windows : mini-forge ou Anaconda avec Python 3.12
-- Le dépôt Quetzal cloné à côté de ce dépôt, sur la branche `must-b`
+- Le dépôt Quetzal cloné à côté de ce dépôt (branche `must-b`), et la procédure d’installation suivie
 
 Les deux dépôts doivent être dans le même dossier parent et le dossier Quetzal doit s’appeler `quetzal` :
 
