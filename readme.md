@@ -45,6 +45,4 @@ uv run python -m ipykernel install --user --name=quetzal_env
 
 Ouvrir `notebooks/2_model/00_launcher.ipynb` depuis le dépôt `quetzal_must-b`. Pour que les chemins relatifs fonctionnent, le répertoire de travail doit être `notebooks/2_model`. Dans VS Code, sélectionner le kernel **quetzal_env** dans la liste **Jupyter Kernels**.
 
-Le launcher propose les scénarios `base` et `base_timetables`. Le choix se fait dans `scenario_list` de `00_launcher.ipynb` ; pour lancer le cas de référence, utiliser `["base"]`.
-
-Après avoir choisi le scénario dans `scenario_list`, exécuter la cellule de préparation du launcher.
+Choisir le scénario dans `scenario_list` (par exemple `["base"]`), puis exécuter les cellules des étapes dans l’ordre : `A00_networks.ipynb`, `A01_zones.ipynb`, `A10_pathfinders.ipynb`, `A20_generation_distribution.ipynb` et `A30_modal_split_assignment.ipynb`. Un code retour `0` indique qu’une étape s’est terminée correctement.
