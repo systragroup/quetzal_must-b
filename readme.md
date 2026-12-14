@@ -46,3 +46,9 @@ uv run python -m ipykernel install --user --name=quetzal_env
 Ouvrir `notebooks/2_model/00_launcher.ipynb` depuis le dépôt `quetzal_must-b`. Pour que les chemins relatifs fonctionnent, le répertoire de travail doit être `notebooks/2_model`. Dans VS Code, sélectionner le kernel **quetzal_env** dans la liste **Jupyter Kernels**.
 
 Choisir le scénario dans `scenario_list` (par exemple `["base"]`), puis exécuter les cellules des étapes dans l’ordre : `A00_networks.ipynb`, `A01_zones.ipynb`, `A10_pathfinders.ipynb`, `A20_generation_distribution.ipynb` et `A30_modal_split_assignment.ipynb`. Un code retour `0` indique qu’une étape s’est terminée correctement.
+
+## Entrées et sorties
+
+Pour le scénario `base`, l’étape A20 lit `inputs/output_LU/input_Quetzal_0.csv`, au format CSV séparé par `;`. Pour mettre à jour les données LU, remplacer ce fichier en conservant son nom, son séparateur et les colonnes attendues, puis relancer le modèle.
+
+Le vecteur d’accessibilité est créé dans `scenarios/base/outputs/accessibilities.csv`. Il contient les champs `NUM_ZONE` et `ACCESSIBILITY`.
