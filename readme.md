@@ -40,3 +40,7 @@ $env:UV_PROJECT_ENVIRONMENT = ".venvs\quetzal_env"
 uv sync --python 3.12
 uv run python -m ipykernel install --user --name=quetzal_env
 ```
+
+## Lancer le modèle
+
+Ouvrir `notebooks/2_model/00_launcher.ipynb` depuis le dépôt `quetzal_must-b`. Pour que les chemins relatifs fonctionnent, le répertoire de travail doit être `notebooks/2_model`. Dans VS Code, sélectionner le kernel **quetzal_env** dans la liste **Jupyter Kernels**.
