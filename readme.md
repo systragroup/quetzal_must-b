@@ -13,10 +13,30 @@ Sous Windows, deux méthodes d’installation sont possibles :
 - **uv — recommandé** : uv gère l’environnement Python 3.12 et les dépendances.
 - **Poetry** : nécessite Miniforge ou Anaconda avec Python 3.12.
 
+## Installation
+
 Les deux dépôts doivent être dans le même dossier parent et le dossier Quetzal doit s’appeler `quetzal` :
 
 ```text
 dossier-de-travail/
 ├── quetzal/
 └── quetzal_must-b/
+```
+
+Depuis le dossier parent où les deux dépôts doivent se trouver :
+
+```bash
+git clone --branch must-b --single-branch git@github.com:systragroup/quetzal.git quetzal
+git clone --branch main --single-branch git@github.com:systragroup/quetzal_must-b.git quetzal_must-b
+```
+
+### Méthode recommandée : uv
+
+Depuis la racine de `quetzal_must-b`, exécuter :
+
+```powershell
+cd ..\quetzal
+$env:UV_PROJECT_ENVIRONMENT = ".venvs\quetzal_env"
+uv sync --python 3.12
+uv run python -m ipykernel install --user --name=quetzal_env
 ```
